@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zqy396.github.io/sitemap.xml
